@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.ayruscreator.narrativebaskets",
+      "sha256_cert_fingerprints": [
+        "4B:91:78:3F:43:74:80:ED:D2:6D:F0:2E:57:91:F8:85:1B:51:E3:D3:A6:08:75:A0:E3:55:58:E8:BE:F5:23:D5"
+      ]
+    }
+  }
+]
